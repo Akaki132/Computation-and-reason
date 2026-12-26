@@ -20,3 +20,4 @@ bias = 4
 m = Neuron(test_weights, bias)
 x = np.array([1, 2])
 print(m.feedforward_value(x))
+
