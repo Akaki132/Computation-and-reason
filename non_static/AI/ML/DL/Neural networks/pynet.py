@@ -35,8 +35,8 @@ class Neural_network:
         self.h2_activation = self.h2.feedforward_value(x)
 
         #final output layer
-        self.o1 = self.o1.feedforward_value(np.array([self.h1_activation, self.h2_activation]))
-        return self.o1
+        self.output1 = self.o1.feedforward_value(np.array([self.h1_activation, self.h2_activation]))
+        return self.output1
 
 network = Neural_network()
 
