@@ -5,6 +5,7 @@ def sigmoid(x):
 
 
 
+
 if __name__ == "__main__":
     x = np.array([1])
     print(sigmoid(x))
